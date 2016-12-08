@@ -15,5 +15,5 @@
 - ログインのフォームと会員登録のフォームをsessions/newに設置した
 - Userの論理削除を実装した
   - 削除されたuserのproductを表示しないようにした
-- gem annotateを追加した
-- gem active_adminで管理画面を追加した
+- gem ‘annotate'を追加した
+- gem ‘active_admin'で管理画面を追加した
