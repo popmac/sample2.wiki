@@ -16,3 +16,4 @@
 - Userの論理削除を実装した
   - 削除されたuserのproductを表示しないようにした
 - gem annotateを追加した
+- gem active_adminで管理画面を追加した
