@@ -26,3 +26,13 @@
 ### 170202
 - イベント移譲を試してみた
 - onメソッドのclickイベントでdataを使ってみた
+
+### 170213
+- capybaraとpoltergeistでスクレイピングをできるようにした
+  - URL先のog:titleを取得
+  - URl先のdescriptionを取得
+  - URL先のog:imgageを取得
+
+### 170219
+- social-share-buttonをインストールした
+- OGPの設定を追加した
