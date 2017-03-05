@@ -36,5 +36,5 @@
 ### 170219
 - social-share-buttonをインストールした
 - OGPの設定を追加した
-  - このアプリでog:imageの設定はasset_pathとimage_urlの両方を試してみた
+  - このアプリでog:imageの設定をasset_path, image_url, の両方で試してみた
   - 本番アプリではasset_pathを採用している
